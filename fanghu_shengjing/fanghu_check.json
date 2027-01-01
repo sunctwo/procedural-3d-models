@@ -1,0 +1,122 @@
+{
+  "objects": {
+    "total": 8312,
+    "mesh": 8312,
+    "curve": 0
+  },
+  "geometry": {
+    "vertices": 502311,
+    "triangles": 960480
+  },
+  "materials": 33,
+  "main_group_extent_m": {
+    "east_west": 100.2,
+    "north_south": 108.5,
+    "height_above_water": 20.8,
+    "bbox_min": [
+      -50.1,
+      -46.3,
+      -2.0
+    ],
+    "bbox_max": [
+      50.1,
+      62.2,
+      20.8
+    ]
+  },
+  "literature_record": {
+    "note": "文献记载：主体南北长 160 m、东西宽 125 m、占地约 2 万 m²、建筑面积约 7000 m²",
+    "two_story_pavilions": 9,
+    "pavilions": 3,
+    "shan_platform_ns_m": 18,
+    "shan_platform_ew_m": 33
+  },
+  "built": {
+    "shan_platform": {
+      "count": 31,
+      "size_xyz": [
+        32.5,
+        22.25,
+        4.57
+      ],
+      "top_z": 2.57
+    },
+    "yingxun_pavilion": {
+      "count": 134,
+      "size_xyz": [
+        12.6,
+        12.6,
+        15.24
+      ],
+      "top_z": 17.81
+    },
+    "jirui_pavilion": {
+      "count": 100,
+      "size_xyz": [
+        9.0,
+        9.0,
+        12.5
+      ],
+      "top_z": 15.07
+    },
+    "ningxiang_pavilion": {
+      "count": 100,
+      "size_xyz": [
+        9.0,
+        9.0,
+        12.5
+      ],
+      "top_z": 15.07
+    },
+    "yichun_hall": {
+      "count": 537,
+      "size_xyz": [
+        23.6,
+        17.05,
+        16.74
+      ],
+      "top_z": 19.14
+    },
+    "jueluan_hall": {
+      "count": 549,
+      "size_xyz": [
+        24.8,
+        17.85,
+        18.38
+      ],
+      "top_z": 20.78
+    },
+    "qionghua_hall": {
+      "count": 519,
+      "size_xyz": [
+        21.6,
+        16.05,
+        15.52
+      ],
+      "top_z": 17.92
+    },
+    "bridge": {
+      "count": 409,
+      "size_xyz": [
+        4.8,
+        13.34,
+        4.92
+      ],
+      "top_z": 3.72
+    },
+    "paifang": {
+      "count": 152,
+      "size_xyz": [
+        12.94,
+        16.7,
+        7.83
+      ],
+      "top_z": 10.4
+    }
+  },
+  "buildings_count": {
+    "halls_2story": 11,
+    "pavilions_main": 3,
+    "pavilions_santan": 5
+  }
+}

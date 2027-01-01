@@ -1,0 +1,81 @@
+{
+  "objects": {
+    "total": 255,
+    "mesh": 245,
+    "curve": 10
+  },
+  "geometry": {
+    "vertices": 23858,
+    "triangles": 46436
+  },
+  "materials": 13,
+  "bbox": {
+    "min": [
+      -1.0317,
+      -0.4163,
+      -0.0
+    ],
+    "max": [
+      1.015,
+      0.4163,
+      1.26
+    ],
+    "size_xyz_m": [
+      2.0467,
+      0.8326,
+      1.26
+    ]
+  },
+  "key_dims_m": {
+    "wheelbase": 1.4,
+    "overall_length": 2.0467,
+    "overall_width": 0.8326,
+    "overall_height": 1.26,
+    "seat_top": 0.8939,
+    "tank_top": 1.0511,
+    "handlebar_height": 1.0775
+  },
+  "tyres": {
+    "wf_tyre": {
+      "z_min": -0.0,
+      "z_max": 0.63,
+      "height": 0.63
+    },
+    "wr_tyre": {
+      "z_min": -0.0,
+      "z_max": 0.65,
+      "height": 0.65
+    }
+  },
+  "lowest_5": [
+    [
+      -0.0,
+      "wf_tyre"
+    ],
+    [
+      -0.0,
+      "wr_tyre"
+    ],
+    [
+      0.096,
+      "wf_rim"
+    ],
+    [
+      0.096,
+      "wr_rim"
+    ],
+    [
+      0.127,
+      "wr_spk17"
+    ]
+  ],
+  "below_ground": [],
+  "objects_without_material": [],
+  "sanity_vs_real_typical": {
+    "wheelbase": "1.35–1.48",
+    "overall_length": "2.05–2.25",
+    "overall_width": "0.70–0.85",
+    "overall_height": "1.05–1.20",
+    "seat_height": "0.78–0.85"
+  }
+}
