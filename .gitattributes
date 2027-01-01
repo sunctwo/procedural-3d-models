@@ -1,3 +1,4 @@
 /test/x.txt filter=lfs diff=lfs merge=lfs -text
 /motorcycle/models/motorcycle.glb filter=lfs diff=lfs merge=lfs -text
 /motorcycle/models/motorcycle.blend filter=lfs diff=lfs merge=lfs -text
+/fanghu_shengjing/models/fanghu.glb filter=lfs diff=lfs merge=lfs -text
